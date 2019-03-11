@@ -2,6 +2,8 @@ Welcome to the FaceSpace wiki!
 
 ## Resources We May Use
 
+[Shape Detection API](https://www.chromestatus.com/feature/4757990523535360)
+
 ## Project Documents
 
 [MVP ERD](https://docs.google.com/document/d/)
