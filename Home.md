@@ -3,6 +3,7 @@ Welcome to the FaceSpace wiki!
 ## Resources We May Use
 
 [Shape Detection API](https://www.chromestatus.com/feature/4757990523535360)
+
 [Shape Detection Code Examples](https://developers.google.com/web/updates/2019/01/shape-detection)
 
 ## Project Documents
