@@ -1,6 +1,7 @@
 Welcome to the FaceSpace wiki!
 
 ## Resources We May Use
+[Accelerated Shape Detection in Images](https://wicg.github.io/shape-detection-api/)
 
 [Shape Detection API](https://www.chromestatus.com/feature/4757990523535360)
 
