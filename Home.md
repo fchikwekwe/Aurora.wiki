@@ -8,7 +8,7 @@ Welcome to the FaceSpace wiki!
 
 ## Project Documents
 
-[MVP ERD](https://docs.google.com/document/d/)
+[MVP ERD](https://www.lucidchart.com/invitations/accept/48e9a234-8e12-45dc-840e-0efe1ca7bea8)
 
 [Wireframes](https://docs.google.com/document/d/)
 
