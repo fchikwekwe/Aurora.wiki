@@ -8,7 +8,12 @@ Welcome to the FaceSpace wiki!
 
 [Introduction to the Shape Detection API](https://blog.arnellebalane.com/introduction-to-the-shape-detection-api-e07425396861)
 
-Raymond Wu's Shape Detection API(https://github.com/RaymondDashWu/shape-detection-api)
+[Raymond Wu's Shape Detection API](https://github.com/RaymondDashWu/shape-detection-api)
+
+[Github Repo to Shape Detection API](https://github.com/WICG/shape-detection-api)
+
+[Accelerated Shape Detection in Images](https://wicg.github.io/shape-detection-api/)
+
 ## Project Documents
 
 [MVP ERD](https://www.lucidchart.com/invitations/accept/48e9a234-8e12-45dc-840e-0efe1ca7bea8)
