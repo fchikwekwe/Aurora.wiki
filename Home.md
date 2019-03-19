@@ -16,6 +16,8 @@ Welcome to the FaceSpace wiki!
 
 [Canvas API](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API)
 
+[Face-API.js](https://github.com/justadudewhohacks/face-api.js?files=1)
+
 ## Project Documents
 
 [MVP ERD](https://www.lucidchart.com/invitations/accept/48e9a234-8e12-45dc-840e-0efe1ca7bea8)
