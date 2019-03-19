@@ -20,7 +20,7 @@ Welcome to the FaceSpace wiki!
 
 [MVP ERD](https://www.lucidchart.com/invitations/accept/48e9a234-8e12-45dc-840e-0efe1ca7bea8)
 
-[Wireframes](https://docs.google.com/document/d/)
+[Wireframes](https://xd.adobe.com/spec/6f42bbe3-f0b4-4410-5bc3-8f3a6ee04b0c-1973/)
 
 [User Interviews](https://docs.google.com/document/d/1bCqTNiHnvjjZIKC9UdtI-DHZo99CbpR7agNk5crk72Q/edit?usp=sharing)
 
