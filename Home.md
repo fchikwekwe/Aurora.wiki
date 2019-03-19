@@ -14,6 +14,8 @@ Welcome to the FaceSpace wiki!
 
 [Accelerated Shape Detection in Images](https://wicg.github.io/shape-detection-api/)
 
+[Canvas API] (https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API)
+
 ## Project Documents
 
 [MVP ERD](https://www.lucidchart.com/invitations/accept/48e9a234-8e12-45dc-840e-0efe1ca7bea8)
