@@ -16,10 +16,19 @@ Welcome to the FaceSpace wiki!
 
 [Canvas API](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API)
 
+***
+
 [Face-API.js](https://github.com/justadudewhohacks/face-api.js?files=1)
 
 [Face-API Tutorial](https://itnext.io/face-api-js-javascript-api-for-face-recognition-in-the-browser-with-tensorflow-js-bcc2a6c4cf07)
 
+[Face-API.js Playground](https://justadudewhohacks.github.io/face-api.js/bbt_face_recognition/) - API Documentation, Face Tracking Demo, and more
+
+[A JavaScript API for Face Detection, Face Recognition and Face Landmark Detection](https://itnext.io/face-api-js-javascript-api-for-face-recognition-in-the-browser-with-tensorflow-js-bcc2a6c4cf07) - a Medium article
+
+[Introducing face-api.js’ MTCNN for Face Detection and 5 Point Face Landmarks with tensorflow.js](https://itnext.io/realtime-javascript-face-tracking-and-face-recognition-using-face-api-js-mtcnn-face-detector-d924dd8b5740) - A Medium article
+
+***
 
 ## Project Documents
 
