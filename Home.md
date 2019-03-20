@@ -18,6 +18,9 @@ Welcome to the FaceSpace wiki!
 
 [Face-API.js](https://github.com/justadudewhohacks/face-api.js?files=1)
 
+[Face-API Tutorial](https://itnext.io/face-api-js-javascript-api-for-face-recognition-in-the-browser-with-tensorflow-js-bcc2a6c4cf07)
+
+
 ## Project Documents
 
 [MVP ERD](https://www.lucidchart.com/invitations/accept/48e9a234-8e12-45dc-840e-0efe1ca7bea8)
