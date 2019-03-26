@@ -40,5 +40,5 @@ Welcome to the FaceSpace wiki!
 
 [User Narratives](https://docs.google.com/document/d/1v1B4Gf8fTLAxLSwZtnuqddWkrnEPL-8z74Y-H6S7Iqk/edit#)
 
-
+[Slides](https://docs.google.com/presentation/d/1ca4JDdSVtZ4J44xP8Y9qmi2xnCZhFV04_nKMS8Ifi4Q/edit?usp=sharing)
 
