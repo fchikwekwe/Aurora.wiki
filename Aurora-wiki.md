@@ -1,4 +1,4 @@
-Welcome to the FaceSpace wiki!
+Welcome to the Aurora-Digital Mirror wiki!
 
 ## Resources We May Use
 
